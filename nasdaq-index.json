@@ -1,0 +1,27 @@
+{
+  "type": "https://ercs.ethereum.org/ERCS/erc-8257#tool-manifest-v1",
+  "name": "Nasdaq Index",
+  "description": "Nasdaq Composite index price, delayed, via Yahoo Finance",
+  "endpoint": "https://finance-api.kdlcfa.workers.dev/nasdaq-index",
+  "inputs": {
+    "type": "object",
+    "properties": {}
+  },
+  "outputs": {
+    "type": "object",
+    "properties": {
+      "symbol": { "type": "string" },
+      "value": { "type": "number" }
+    }
+  },
+  "creatorAddress": "0xb8558a6f4f90119566c5e43cb723d7fd8f401757",
+  "tags": ["trading", "defi"],
+  "pricing": [
+    {
+      "amount": "10000",
+      "asset": "eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "recipient": "eip155:8453:0xe3738580eDe5384Bb8b8d1c8786b391C59D2668D",
+      "protocol": "x402"
+    }
+  ]
+}
